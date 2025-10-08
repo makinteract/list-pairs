@@ -1,0 +1,14 @@
+{
+  "name": "list-pairs",
+  "description": "Providing basic prompt techniques and chains for OpenAI's response API",
+  "version": "0.1.0",
+  "author": "MAKinteract",
+  "main": "index.js",
+  "type": "module",
+  "keywords": [],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/makinteract/list-pairs.git"
+  },
+  "license": "MIT"
+}
