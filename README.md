@@ -64,3 +64,7 @@ Refer to [this file](./example.js) for a working example.
 ## License
 
 MIT
+
+## Credits
+
+Developed by [MAKinteract](https://make.kaist.ac.kr/andrea) with ♥️.
