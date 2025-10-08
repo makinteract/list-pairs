@@ -1,11 +1,18 @@
 {
   "name": "list-pairs",
-  "description": "Providing basic prompt techniques and chains for OpenAI's response API",
+  "description": "Making lists of pairs easy",
   "version": "0.1.0",
   "author": "MAKinteract",
   "main": "index.js",
   "type": "module",
-  "keywords": [],
+  "keywords": [
+    "list",
+    "pairs",
+    "array",
+    "object",
+    "utility",
+    "groupby"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/makinteract/list-pairs.git"
