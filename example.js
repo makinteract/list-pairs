@@ -1,4 +1,5 @@
 import { pair, noSelf, noDuplicates, noReverse, uniquePairs } from './index.js';
+// import { pair, noSelf, noDuplicates, noReverse, uniquePairs } from 'list-pairs';
 
 // Array of numbers
 const numbers = [1, 2, 3];
