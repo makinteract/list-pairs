@@ -3,7 +3,20 @@
 [![NPM Version](https://img.shields.io/npm/v/list-pairs.svg?style=flat)](https://www.npmjs.org/package/list-pairs)
 [![NPM Downloads](https://img.shields.io/npm/dm/list-pairs.svg?style=flat)](https://npmcharts.com/compare/list-pairs?minimal=true)
 
-Form pairs using all the elements in an array. You can selectively choose whether to allow pairs formed from the same elements (`[a, a]`), whether to allow duplicates (`[a, b]` and `[a, b]`), or symmetric cases (`[a, b]` and `[b, a]`).
+Form pairs using all the elements in an array.
+
+```
+[1, 2, 4, 1, 3] //=> [ [ 1, 2 ],
+                       [ 1, 4 ],
+                       [ 1, 3 ],
+                       [ 2, 4 ],
+                       [ 2, 3 ],
+                       [ 4, 3 ] ]
+```
+
+You can selectively choose whether to allow pairs formed from the same elements (`[a, a]`), whether to allow duplicates (`[a, b]` and `[a, b]`), or symmetric cases (`[a, b]` and `[b, a]`).
+
+If the original array is an array of objects, the resulting array contains references to the originals.
 
 ## Install
 

@@ -7,24 +7,22 @@ export function noSelf(pairs) {
 }
 
 export function noDuplicates(pairs) {
-  const stringified = pairs.map((pair) => JSON.stringify(pair));
-  const unique = [...new Set(stringified)];
-  return unique.map((str) => JSON.parse(str));
+  return pairs.filter((pair, index) => {
+    const stringified = JSON.stringify(pair);
+    return pairs.findIndex((p) => JSON.stringify(p) === stringified) === index;
+  });
 }
 
 export function noReverse(pairs) {
   const results = [];
   while (pairs.length != 0) {
-    const pair = pairs.pop();
+    const pair = pairs.shift();
     results.push(pair);
-    const reversed = pair.reverse();
+    const copy = JSON.parse(JSON.stringify(pair));
+    const reversed = copy.reverse();
     pairs = pairs.filter((p) => JSON.stringify(p) !== JSON.stringify(reversed));
   }
-  return results.sort((a, b) => {
-    const aStr = JSON.stringify(a);
-    const bStr = JSON.stringify(b);
-    return aStr < bStr ? -1 : aStr > bStr ? 1 : 0;
-  });
+  return results;
 }
 
 export function uniquePairs(array) {

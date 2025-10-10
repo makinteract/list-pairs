@@ -1,7 +1,7 @@
 {
   "name": "list-pairs",
   "description": "Making lists of pairs easy",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "MAKinteract",
   "main": "index.js",
   "type": "module",
